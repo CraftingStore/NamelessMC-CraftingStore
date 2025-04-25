@@ -30,8 +30,8 @@ class CraftingStoreModule extends Module
 
         $name = 'CraftingStore';
         $author = 'CraftingStore';
-        $moduleVersion = '1.15';
-        $namelessVersion = '2.1.1';
+        $moduleVersion = '1.15.1';
+        $namelessVersion = '2.2.1';
 
         parent::__construct($this, $name, $author, $moduleVersion, $namelessVersion);
 
@@ -53,7 +53,7 @@ class CraftingStoreModule extends Module
      * @var Widget $widgets
      * @var null $template
      */
-     public function onPageLoad(User $user, Pages $pages, Cache $cache, Smarty $smarty, $navs, Widgets $widgets, $template)
+     public function onPageLoad($user, $pages, $cache, $smarty, $navs, $widgets, $template)
     {
         // Permissions
         PermissionHandler::registerPermissions('CraftingStore', [
